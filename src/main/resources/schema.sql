@@ -1,6 +1,17 @@
 CREATE TABLE IF NOT EXISTS users (
     id INT AUTO_INCREMENT PRIMARY KEY,
     username VARCHAR(64) NOT NULL,
+    full_name VARCHAR(128) NOT NULL,
     email VARCHAR(128) NOT NULL,
-    role VARCHAR(32) NOT NULL
+    department VARCHAR(64) NOT NULL,
+    role VARCHAR(32) NOT NULL,
+    password VARCHAR(128) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS announcements (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(160) NOT NULL,
+    author VARCHAR(64) NOT NULL,
+    body VARCHAR(2000) NOT NULL,
+    created_at VARCHAR(32) NOT NULL
 );

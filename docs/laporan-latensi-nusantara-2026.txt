@@ -1,0 +1,26 @@
+KONEKSI.ID — LAPORAN RISET INFRASTRUKTUR NUSANTARA 2026
+=========================================================
+Rubrik  : Infrastruktur & Interkoneksi
+Penulis : Diana Kusuma, Alice Pratama
+Edisi   : No. 48 · Desember 2026
+
+RINGKASAN EKSEKUTIF
+Traffic internet domestik Indonesia tumbuh 34% secara tahunan sepanjang 2026,
+namun ketimpangan jalur peering antar-pulau masih menyumbang latensi tambahan
+sebesar 22-48 ms untuk rute Jakarta - Makassar dan Batam - Manado.
+
+TEMUAN UTAMA
+1. Konsentrasi Peering di Jabodetabek
+   Sebagian besar pertukaran trafik lokal (IXP) masih berpusat di simpul Jakarta
+   dan Bekasi, sehingga paket antar-kota di luar Jawa kerap memutar lewat simpul
+   pusat sebelum kembali ke wilayah timur.
+
+2. Ketahanan Kabel Bawah Laut
+   Gangguan pada segmen Laut Jawa bagian barat dan Selat Makassar menunjukkan
+   perlunya jalur cadangan (diverse terrestrial & submarine path) bagi penyedia
+   layanan cloud maupun operator jaringan daerah.
+
+3. Rekomendasi Teknis
+   - Perluasan titik peering regional di Surabaya, Balikpapan, dan Makassar.
+   - Adopsi BGP Anycast untuk layanan DNS dan gerbang autentikasi publik.
+   - Pengukuran latensi berkala melalui utilitas uji jaringan terbuka.

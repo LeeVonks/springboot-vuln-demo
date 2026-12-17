@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Koneksi.id — Jurnal Infrastruktur Digital, Keamanan &amp; Rekayasa Sistem</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-top">
+      <span class="mono-meta">Edisi No. 48 &middot; Jakarta &middot; 17 Desember 2026</span>
+      <div class="masthead-account">
+        <span id="statusSummary" class="mono-meta">Status Jaringan: Memeriksa...</span>
+        <button id="openSignInBtn" class="text-action" type="button">Masuk Pembaca</button>
+        <span id="readerSessionBar" class="hidden mono-meta">
+          <strong id="readerSessionName">Pembaca</strong>
+          &middot;
+          <button id="signOutBtn" class="text-action" type="button">Keluar</button>
+        </span>
+      </div>
+    </div>
+
+    <div class="container masthead-center">
+      <a class="wordmark" href="#beranda" data-nav="beranda">Koneksi.id</a>
+      <p class="tagline">Jurnal Infrastruktur Digital, Keamanan &amp; Rekayasa Sistem</p>
+    </div>
+
+    <nav class="masthead-nav" aria-label="Navigasi Utama">
+      <div class="container nav-row">
+        <a class="nav-link active" href="#beranda" data-nav="beranda">Beranda</a>
+        <a class="nav-link" href="#penulis" data-nav="penulis">Redaksi &amp; Penulis</a>
+        <a class="nav-link" href="#arsip" data-nav="arsip">Arsip Whitepaper</a>
+        <a class="nav-link" href="#lab" data-nav="lab">Lab Jaringan</a>
+        <a class="nav-link" href="/welcome?name=Pembaca">Kartu Pembaca</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container page-body">
+    <!-- BERANDA -->
+    <section id="section-beranda" class="page-section">
+      <div class="front-grid">
+        <article class="lead-column">
+          <div class="kicker">LIPUTAN UTAMA &middot; INFRASTRUKTUR</div>
+          <h1 class="editorial-headline lead-headline">Di Balik Kabel Bawah Laut Nusantara: Mengapa Latensi Antar-Pulau Masih Menjadi Tantangan</h1>
+          <p class="deck">Trafik internet domestik tumbuh pesat sepanjang 2026, namun ketimpangan titik peering di luar Jawa masih membuat paket data harus memutar ribuan kilometer sebelum tiba di tujuan.</p>
+          <div class="byline">Oleh Diana Kusuma &amp; Alice Pratama &middot; 8 menit baca</div>
+
+          <figure class="topology-figure">
+            <svg viewBox="0 0 680 180" role="img" aria-label="Diagram Topologi Simpul Peering Nusantara">
+              <line x1="65" y1="55" x2="215" y2="115" stroke="#141413" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <line x1="215" y1="115" x2="365" y2="122" stroke="#141413" stroke-width="2"/>
+              <line x1="365" y1="122" x2="505" y2="95" stroke="#141413" stroke-width="1.5"/>
+              <line x1="505" y1="95" x2="615" y2="48" stroke="#141413" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <line x1="215" y1="115" x2="505" y2="95" stroke="#b83227" stroke-width="1.2" stroke-opacity="0.55"/>
+
+              <circle cx="65" cy="55" r="6" fill="#141413"/>
+              <circle cx="215" cy="115" r="8" fill="#b83227"/>
+              <circle cx="365" cy="122" r="6" fill="#141413"/>
+              <circle cx="505" cy="95" r="6" fill="#141413"/>
+              <circle cx="615" cy="48" r="6" fill="#141413"/>
+
+              <text x="65" y="38" text-anchor="middle" font-family="monospace" font-size="11" fill="#141413">BATAM</text>
+              <text x="215" y="142" text-anchor="middle" font-family="monospace" font-size="11" font-weight="600" fill="#b83227">JAKARTA (IXP)</text>
+              <text x="365" y="146" text-anchor="middle" font-family="monospace" font-size="11" fill="#141413">SURABAYA</text>
+              <text x="505" y="122" text-anchor="middle" font-family="monospace" font-size="11" fill="#141413">MAKASSAR</text>
+              <text x="615" y="32" text-anchor="middle" font-family="monospace" font-size="11" fill="#141413">MANADO</text>
+
+              <text x="135" y="76" font-family="monospace" font-size="10" fill="#76746d">14 ms</text>
+              <text x="290" y="110" font-family="monospace" font-size="10" fill="#76746d">11 ms</text>
+              <text x="438" y="98" font-family="monospace" font-size="10" fill="#76746d">19 ms</text>
+              <text x="562" y="64" font-family="monospace" font-size="10" fill="#76746d">16 ms</text>
+            </svg>
+            <figcaption class="figure-caption">Gambar 1.1 &mdash; Ilustrasi rute interkoneksi utama antar-simpul Indonesia berdasarkan pengukuran Lab Jaringan Koneksi.id (Q4 2026).</figcaption>
+          </figure>
+
+          <p class="body-copy">Sebagian besar penyedia konten dan operator jaringan masih menumpukan pertukaran trafik lokal di simpul Jabodetabek. Ketika jalur kabel laut di segmen barat mengalami gangguan, rute cadangan sering kali memicu lonjakan latensi hingga dua kali lipat bagi pengguna di kawasan Indonesia Timur.</p>
+          <p class="body-copy">Melalui laporan riset terbaru, tim Lab Jaringan memetakan opsi desentralisasi peering di Surabaya dan Makassar sekaligus menyediakan utilitas uji konektivitas terbuka bagi pembaca teknis.</p>
+
+          <div class="inline-links">
+            <a class="editorial-link" href="#arsip" data-nav="arsip" data-open-doc="laporan-latensi-nusantara-2026.txt">Baca Laporan Lengkap (Whitepaper) &rarr;</a>
+            <a class="editorial-link" href="#lab" data-nav="lab">Uji Latensi di Lab Jaringan &rarr;</a>
+          </div>
+        </article>
+
+        <aside class="rail-column">
+          <article class="rail-item">
+            <div class="kicker">KEAMANAN REDAKSI</div>
+            <h2 class="rail-title"><button class="brief-index-btn" type="button" data-open-doc-nav="pedoman-keamanan-redaksi.txt">Standar Perlindungan Narasumber dan Dokumen Investigasi</button></h2>
+            <p class="body-copy">Bagaimana meja redaksi teknologi mengelola verifikasi arsip dokumen serta pembatasan akses internal tanpa menghambat alur kerja liputan.</p>
+            <span class="mono-meta">Dokumen: pedoman-keamanan-redaksi.txt</span>
+          </article>
+
+          <article class="rail-item">
+            <div class="kicker">REDAKSI &amp; KONTRIBUTOR</div>
+            <h2 class="rail-title"><a href="#penulis" data-nav="penulis">Mengenal Enam Penulis dan Editor Desk Infrastruktur 2026</a></h2>
+            <p class="body-copy">Telusuri profil jurnalis, peneliti data, serta kontak resmi masing-masing desk liputan di direktori redaksi kami.</p>
+            <span class="mono-meta">Direktori: #penulis</span>
+          </article>
+
+          <article class="rail-item">
+            <div class="kicker">PANDUAN MENULIS</div>
+            <h2 class="rail-title"><button class="brief-index-btn" type="button" data-open-doc-nav="panduan-kontributor.txt">Undangan Naskah: Bedah Arsitektur &amp; Studi Kasus Lapangan</button></h2>
+            <p class="body-copy">Kami membuka ruang bagi praktisi sistem terdistribusi untuk mengirimkan esai teknis sepanjang 1.500 hingga 3.000 kata.</p>
+            <span class="mono-meta">Dokumen: panduan-kontributor.txt</span>
+          </article>
+
+          <div class="subscribe-box">
+            <div class="kicker">EDISI PEMBACA</div>
+            <p class="body-copy" style="margin-bottom: 12px;">Buat kartu keanggotaan pembaca digital untuk menyimpan arsip edisi mingguan.</p>
+            <a class="btn-outline btn-sm" href="/welcome?name=Pembaca">Buat Kartu Pembaca &rarr;</a>
+          </div>
+        </aside>
+      </div>
+
+      <hr class="double-rule">
+
+      <div class="lower-grid">
+        <div>
+          <div class="section-bar">
+            <h2>Surat Pembaca &amp; Catatan Redaksi</h2>
+            <button id="togglePostDispatchBtn" class="text-action" type="button">+ Kirim Catatan</button>
+          </div>
+
+          <form id="dispatchForm" class="dispatch-form editorial-form hidden">
+            <div>
+              <label class="field-label" for="dispTitle">Judul Catatan</label>
+              <input id="dispTitle" class="input-line" type="text" placeholder="mis. Tanggapan soal Peta Peering Regional" required>
+            </div>
+            <div>
+              <label class="field-label" for="dispAuthor">Nama / Kota</label>
+              <input id="dispAuthor" class="input-line" type="text" placeholder="mis. Raka Mahendra · Bandung">
+            </div>
+            <div>
+              <label class="field-label" for="dispBody">Isi Surat atau Catatan</label>
+              <textarea id="dispBody" class="textarea-line" placeholder="Tuliskan tanggapan atau catatan teknis Anda..." required></textarea>
+            </div>
+            <div id="dispError" class="notice-error hidden"></div>
+            <div class="form-actions">
+              <button class="btn-ink btn-sm" type="submit">Kirim ke Redaksi</button>
+              <button id="cancelDispBtn" class="btn-outline btn-sm" type="button">Batal</button>
+            </div>
+          </form>
+
+          <div id="dispatchesFeed" class="dispatch-list"></div>
+        </div>
+
+        <div>
+          <div class="section-bar">
+            <h2>Arsip Riset Pilihan</h2>
+            <a class="text-action" href="#arsip" data-nav="arsip">Lihat Semua &rarr;</a>
+          </div>
+          <ul id="frontArchiveIndex" class="brief-index-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- REDAKSI & PENULIS -->
+    <section id="section-penulis" class="page-section hidden">
+      <div class="kicker">DIREKTORI REDAKSI</div>
+      <h1 class="section-heading">Redaksi &amp; Kontributor</h1>
+      <p class="body-copy">Cari profil penulis, reporter, dan editor Koneksi.id berdasarkan nama pengguna (*username*).</p>
+
+      <form id="directorySearchForm" class="search-strip">
+        <input id="directorySearchInput" class="input-line" type="text" placeholder="Masukkan username kontributor (mis. alice, bob, diana)...">
+        <button class="btn-ink" type="submit">Cari Penulis</button>
+        <button id="showAllUsersBtn" class="btn-outline" type="button">Tampilkan Semua</button>
+      </form>
+
+      <div id="directoryError" class="notice-error hidden"></div>
+
+      <div class="editorial-table-wrap">
+        <table class="editorial-table">
+          <thead>
+            <tr>
+              <th>Nama &amp; Akun</th>
+              <th>Desk Liputan</th>
+              <th>Surel Redaksi</th>
+              <th>Peran</th>
+            </tr>
+          </thead>
+          <tbody id="directoryTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ARSIP WHITEPAPER -->
+    <section id="section-arsip" class="page-section hidden">
+      <div class="kicker">PUSTAKA DOKUMEN</div>
+      <h1 class="section-heading">Arsip Whitepaper &amp; Pedoman</h1>
+      <p class="body-copy">Baca laporan riset infrastruktur, panduan kontributor, serta pedoman redaksi langsung dari repositori arsip.</p>
+
+      <div class="archive-grid">
+        <aside class="archive-sidebar">
+          <div class="field-label">Daftar Dokumen</div>
+          <div id="docsFileList" class="archive-list"></div>
+        </aside>
+
+        <div class="archive-reader">
+          <form id="customDocForm" class="search-strip" style="margin-top: 0;">
+            <input id="customDocInput" class="input-line" type="text" placeholder="Nama berkas di docs/ (mis. hello.txt)">
+            <button class="btn-ink btn-sm" type="submit">Buka Berkas</button>
+          </form>
+          <div id="activeDocTitle" class="kicker" style="margin-bottom: 6px;">MEMUAT DOKUMEN...</div>
+          <pre id="docViewer" class="doc-paper">Memuat isi dokumen...</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAB JARINGAN -->
+    <section id="section-lab" class="page-section hidden">
+      <div class="kicker">UTILITAS PUBLIK</div>
+      <h1 class="section-heading">Lab Jaringan: Uji Keterjangkauan Host</h1>
+      <p class="body-copy">Perangkat pengujian ICMP dasar dari server Koneksi.id untuk memeriksa respons host atau alamat IP secara langsung.</p>
+
+      <form id="pingForm" class="search-strip">
+        <input id="pingHostInput" class="input-line" type="text" value="127.0.0.1" placeholder="Hostname atau alamat IP (mis. 127.0.0.1)">
+        <button id="pingSubmitBtn" class="btn-ink" type="submit">Jalankan Ping</button>
+      </form>
+
+      <div class="target-chips">
+        <span class="mono-meta">Target cepat:</span>
+        <button class="target-chip ping-chip" type="button" data-host="127.0.0.1">127.0.0.1</button>
+        <button class="target-chip ping-chip" type="button" data-host="localhost">localhost</button>
+      </div>
+
+      <div class="bench-terminal">
+        <div class="bench-header">
+          <span>Output Diagnostik &mdash; ICMP Bench</span>
+          <button id="copyPingOutputBtn" class="text-action" type="button" style="color: #ece9e0;">Salin Output</button>
+        </div>
+        <pre id="pingOutput" class="bench-output">Siap. Masukkan host target dan tekan "Jalankan Ping".</pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Koneksi.id &middot; PT Media Jaringan Nusantara &middot; Jakarta</span>
+      <span class="mono-meta">ISSN 2985-4120</span>
+    </div>
+  </footer>
+
+  <!-- MODAL MASUK PEMBACA -->
+  <div id="signInModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="signInTitle">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <h2 id="signInTitle">Masuk Akun Pembaca</h2>
+        <button class="text-action close-modal-btn" type="button" data-close="signInModal">Tutup</button>
+      </div>
+      <p class="body-copy">Gunakan akun kontributor atau pembaca terdaftar Koneksi.id Anda.</p>
+      <form id="signInForm" class="editorial-form">
+        <div>
+          <label class="field-label" for="loginUsername">Nama Pengguna</label>
+          <input id="loginUsername" class="input-line" type="text" placeholder="username" required>
+        </div>
+        <div>
+          <label class="field-label" for="loginPassword">Kata Sandi</label>
+          <input id="loginPassword" class="input-line" type="password" placeholder="••••••••" required>
+        </div>
+        <div id="loginAlert" class="notice-error hidden"></div>
+        <div class="form-actions">
+          <button class="btn-ink" type="submit">Masuk</button>
+          <button class="btn-outline close-modal-btn" type="button" data-close="signInModal">Batal</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- HIDDEN AUDIT DRAWER (Shift + ? atau Ctrl + Shift + L) -->
+  <div id="auditDrawer" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="auditTitle">
+    <div class="modal-sheet modal-wide">
+      <div class="modal-head">
+        <h2 id="auditTitle">Referensi Payload Pengujian (Tersembunyi)</h2>
+        <button class="text-action close-modal-btn" type="button" data-close="auditDrawer">Tutup (Esc)</button>
+      </div>
+      <p class="mono-meta" style="margin-top:0;">Pintasan: Shift + ? atau Ctrl + Shift + L &middot; Akun demo: alice / alice123</p>
+
+      <div class="audit-row">
+        <div class="audit-row-top">
+          <strong>1. SQL Injection &mdash; Pencarian Penulis (CWE-89)</strong>
+          <button class="btn-outline btn-sm try-lab-btn" type="button" data-lab="sqli-search">Isi di Direktori</button>
+        </div>
+        <div class="mono-meta">Endpoint: GET /api/users/search?username=...</div>
+        <code class="audit-payload">' OR '1'='1</code>
+      </div>
+
+      <div class="audit-row">
+        <div class="audit-row-top">
+          <strong>2. SQL Injection Auth Bypass &amp; Plaintext Password (CWE-89 / CWE-256)</strong>
+          <button class="btn-outline btn-sm try-lab-btn" type="button" data-lab="sqli-login">Isi di Form Masuk</button>
+        </div>
+        <div class="mono-meta">Endpoint: POST /api/auth/login</div>
+        <code class="audit-payload">admin' OR '1'='1' --</code>
+      </div>
+
+      <div class="audit-row">
+        <div class="audit-row-top">
+          <strong>3. OS Command Injection &mdash; Lab Jaringan (CWE-78)</strong>
+          <button class="btn-outline btn-sm try-lab-btn" type="button" data-lab="cmdi">Isi di Lab Jaringan</button>
+        </div>
+        <div class="mono-meta">Endpoint: GET /api/tools/ping?host=...</div>
+        <code class="audit-payload">127.0.0.1; id</code>
+      </div>
+
+      <div class="audit-row">
+        <div class="audit-row-top">
+          <strong>4. Path Traversal &mdash; Arsip Whitepaper (CWE-22)</strong>
+          <button class="btn-outline btn-sm try-lab-btn" type="button" data-lab="path">Isi di Arsip</button>
+        </div>
+        <div class="mono-meta">Endpoint: GET /api/files/read?name=...</div>
+        <code class="audit-payload">../pom.xml</code>
+      </div>
+
+      <div class="audit-row">
+        <div class="audit-row-top">
+          <strong>5. Stored XSS &mdash; Surat Pembaca (CWE-79)</strong>
+          <button class="btn-outline btn-sm try-lab-btn" type="button" data-lab="stored-xss">Isi Form Catatan</button>
+        </div>
+        <div class="mono-meta">Endpoint: POST /api/announcements (dirender via innerHTML)</div>
+        <code class="audit-payload">&lt;img src=x onerror=alert('Stored-XSS')&gt;</code>
+      </div>
+
+      <div class="audit-row">
+        <div class="audit-row-top">
+          <strong>6. Reflected XSS &mdash; Kartu Pembaca (CWE-79)</strong>
+          <a class="btn-outline btn-sm" href="/welcome?name=%3Cimg%20src%3Dx%20onerror%3Dalert('Reflected-XSS')%3E">Buka /welcome</a>
+        </div>
+        <div class="mono-meta">Endpoint: GET /welcome?name=...</div>
+        <code class="audit-payload">/welcome?name=&lt;img src=x onerror=alert('Reflected-XSS')&gt;</code>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+KONEKSI.ID — PANDUAN KONTRIBUTOR & GAYA SELINGKUNG
+=================================================
+Versi   : 2026.4
+Kontak  : redaksi@koneksi.id
+
+1. Fokus Liputan
+   Koneksi.id menerima esai panjang, bedah arsitektur sistem, laporan lapangan
+   infrastruktur telekomunikasi, serta analisis kebijakan digital Indonesia dan
+   Asia Tenggara.
+
+2. Struktur Naskah
+   - Panjang naskah fitur utama: 1.500 - 3.000 kata.
+   - Sertakan data pengukuran, topologi jaringan, atau kutipan sumber primer
+     yang dapat diverifikasi pembaca.
+   - Hindari jargon pemasaran; utamakan kejelasan teknis dan konteks lapangan.
+
+3. Proses Sunting
+   Setiap naskah ditinjau oleh editor desk terkait dan diuji faktanya bersama
+   tim Riset & Data sebelum terbit di edisi mingguan.

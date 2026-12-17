@@ -1,0 +1,20 @@
+KONEKSI.ID — PEDOMAN KEAMANAN DIGITAL & PERLINDUNGAN SUMBER
+===========================================================
+Rubrik  : Kebijakan Redaksi & Keamanan Siber
+Editor  : Redaksi Koneksi.id
+
+1. Prinsip Perlindungan Narasumber
+   - Komunikasi sensitif antara reporter dan narasumber teknis wajib menggunakan
+     kanal terenkripsi ujung-ke-ujung dengan verifikasi sidik jari kunci.
+   - Metadata dokumen mentah harus dibersihkan sebelum diarsipkan ke repositori
+     publikasi bersama.
+
+2. Integritas Sistem Publikasi
+   - Seluruh pengajuan catatan pembaca dan artikel tamu melewati tinjauan redaksi
+     sebelum dipromosikan ke halaman utama edisi cetak dan digital.
+   - Akses administratif pada sistem manajemen konten dibatasi khusus untuk tim
+     Teknologi & Sistem serta Editor bertugas.
+
+3. Pelaporan Kerentanan
+   Peneliti keamanan yang menemukan celah pada layanan web Koneksi.id dapat
+   menghubungi meja redaksi teknologi melalui admin@koneksi.id.
