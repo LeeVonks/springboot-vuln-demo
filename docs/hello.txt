@@ -1,0 +1,2 @@
+Hello from springboot-vuln-demo!
+This sample document is served by /api/files/read?name=hello.txt.
